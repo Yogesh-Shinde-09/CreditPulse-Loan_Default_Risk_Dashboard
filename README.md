@@ -7,6 +7,8 @@ A 3-page Power BI dashboard that turns a raw consumer-loan book into an early-wa
 ![Domain](https://img.shields.io/badge/Domain-Banking%20%2F%20Credit%20Risk-blue)
 ![Status](https://img.shields.io/badge/Status-Complete-brightgreen)
 
+![CreditPulse Dashboard](screenshots/creditpulse_loan_default_risk_dashboard.png)
+
 ---
 
 ## 📌 Business Problem
@@ -68,6 +70,8 @@ Where the exec view says *"defaults are up,"* this page answers *"defaults are u
 - Default Rate % by **Marital Status** (bar)
 - Default Rate % by **DTI Risk Flag** (bar)
 
+![Risk & Segmentation](screenshots/risk_segment.png)
+
 ### 3️⃣ Borrower Profile Deep Dive
 Drills into the human factors behind the risk numbers.
 
@@ -78,6 +82,8 @@ Drills into the human factors behind the risk numbers.
 - Default Rate % by **Education** (bar)
 - Default Rate % by **Has Mortgage** (bar)
 - Default Rate % pivot — **Age Group × Loan Purpose**
+
+![Borrower Profile Deep Dive](screenshots/borrower_profile_deep_dive.png)
 
 ---
 
